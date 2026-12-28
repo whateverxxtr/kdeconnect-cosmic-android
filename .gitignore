@@ -1,0 +1,24 @@
+# Build outputs & Gradle / Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+
+# Local environment & IDE files
+local.properties
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Signing keys & secrets (never commit)
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
